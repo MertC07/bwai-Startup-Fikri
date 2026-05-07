@@ -1,4 +1,4 @@
-# 🚀 Startup Yatırım Değerlendirme Motoru
+# 🚀 Startup Yatırım Değerlendirme Motoru (Build With AI Türkiye - Google Developer Communities Turkey)
 
 Yapay zeka destekli, modern ve kullanıcı dostu bir yatırım değerlendirme aracıdır. Kullanıcıların sunduğu startup veya proje fikirlerini **pazar büyüklüğü** ve **teknik zorluk** dengesine göre analiz ederek detaylı bir risk-getiri raporu oluşturur.
 
